@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { motion, AnimatePresence, cubicBezier } from 'framer-motion'
+import { motion, AnimatePresence, cubicBezier, type Variants } from 'framer-motion'
 import {
   Search, Brain, Cpu, Network, ShieldCheck, Zap,
   type LucideIcon,
@@ -90,17 +90,17 @@ const NODE_POSITIONS = STAGES.map((_, i) => {
 
 // ── Variants ──────────────────────────────────────────────────────────────────
 
-const fadeIn = {
+const fadeIn: Variants = {
   hidden:  { opacity: 0 },
   visible: { opacity: 1, transition: { duration: 0.5, ease: 'easeOut' as const } },
 }
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden:  { opacity: 0, y: 28 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.72, ease: EASE } },
 }
 
-const slideLeft = {
+const slideLeft: Variants = {
   hidden:  { opacity: 0, x: -20 },
   visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: EASE } },
 }

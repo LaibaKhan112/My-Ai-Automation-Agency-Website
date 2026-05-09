@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { motion } from 'framer-motion'
+import { motion, type Variants } from 'framer-motion'
 import Link from 'next/link'
 import {
   ShoppingCart, Bot, Users, PhoneCall, Mail,
@@ -31,27 +31,27 @@ const ICON_MAP: Record<string, LucideIcon> = {
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
-const headerContainer = {
+const headerContainer: Variants = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.11, delayChildren: 0.04 } },
 }
 
-const fadeIn = {
+const fadeIn: Variants = {
   hidden: { opacity: 0 },
   visible: { opacity: 1, transition: { duration: 0.55, ease: 'easeOut' as const } },
 }
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 28 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.72, ease: EASE } },
 }
 
-const gridContainer = {
+const gridContainer: Variants = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.08, delayChildren: 0.1 } },
 }
 
-const cardEntry = {
+const cardEntry: Variants = {
   hidden: { opacity: 0, y: 36 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: EASE } },
 }

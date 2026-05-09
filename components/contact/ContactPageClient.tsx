@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence, type Variants } from 'framer-motion'
 import Link from 'next/link'
 import {
   Send, Mail, MapPin, Clock, Calendar,
@@ -61,32 +61,32 @@ interface FormErrors {
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
-const fadeIn = {
+const fadeIn: Variants = {
   hidden:  { opacity: 0 },
   visible: { opacity: 1, transition: { duration: 0.55, ease: 'easeOut' as const } },
 }
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden:  { opacity: 0, y: 28 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.72, ease: EASE } },
 }
 
-const slideLeft = {
+const slideLeft: Variants = {
   hidden:  { opacity: 0, x: -52 },
   visible: { opacity: 1, x: 0, transition: { duration: 0.88, ease: EASE } },
 }
 
-const slideRight = {
+const slideRight: Variants = {
   hidden:  { opacity: 0, x: 52 },
   visible: { opacity: 1, x: 0, transition: { duration: 0.88, ease: EASE } },
 }
 
-const stagger = {
+const stagger: Variants = {
   hidden:  {},
   visible: { transition: { staggerChildren: 0.065, delayChildren: 0.08 } },
 }
 
-const fieldEntry = {
+const fieldEntry: Variants = {
   hidden:  { opacity: 0, y: 16 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.52, ease: EASE } },
 }

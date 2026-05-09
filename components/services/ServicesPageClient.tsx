@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
-import { motion } from 'framer-motion'
+import { motion, type Variants } from 'framer-motion'
 import {
   ShoppingCart, Bot, Users, PhoneCall, Mail,
   MessageCircle, Database, Workflow, Calendar,
@@ -23,27 +23,27 @@ const ICON_MAP: Record<string, LucideIcon> = {
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
-const fadeIn = {
+const fadeIn: Variants = {
   hidden:  { opacity: 0 },
   visible: { opacity: 1, transition: { duration: 0.55, ease: 'easeOut' as const } },
 }
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden:  { opacity: 0, y: 28 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.72, ease: EASE } },
 }
 
-const cardEntry = {
+const cardEntry: Variants = {
   hidden:  { opacity: 0, y: 36 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: EASE } },
 }
 
-const gridStagger = {
+const gridStagger: Variants = {
   hidden:  {},
   visible: { transition: { staggerChildren: 0.08, delayChildren: 0.06 } },
 }
 
-const heroStagger = {
+const heroStagger: Variants = {
   hidden:  {},
   visible: { transition: { staggerChildren: 0.11, delayChildren: 0.05 } },
 }

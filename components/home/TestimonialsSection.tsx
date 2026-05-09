@@ -1,6 +1,6 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { motion, type Variants } from 'framer-motion'
 import { Star } from 'lucide-react'
 
 // ── Testimonial data ───────────────────────────────────────────────────────────
@@ -144,17 +144,17 @@ const TESTIMONIALS: Testimonial[] = [
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden:  { opacity: 0, y: 32 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: EASE } },
 }
 
-const fadeIn = {
+const fadeIn: Variants = {
   hidden:  { opacity: 0 },
   visible: { opacity: 1, transition: { duration: 0.5, ease: 'easeOut' as const } },
 }
 
-const stagger = {
+const stagger: Variants = {
   hidden:   {},
   visible:  { transition: { staggerChildren: 0.1, delayChildren: 0.05 } },
 }
