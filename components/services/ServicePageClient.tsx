@@ -130,17 +130,6 @@ function SubServiceCard({ sub, color }: { sub: SubService; color: string }) {
               {sub.title}
             </h3>
           </div>
-          <motion.div
-            animate={hovered ? { x: 2, y: -2, opacity: 1 } : { x: 0, y: 0, opacity: 0.35 }}
-            transition={{ type: 'spring', stiffness: 300, damping: 24 }}
-            className="shrink-0"
-          >
-            <ArrowUpRight
-              className="w-4 h-4 mt-0.5"
-              style={{ color: hovered ? color : 'rgba(255,255,255,0.4)' }}
-              strokeWidth={1.75}
-            />
-          </motion.div>
         </div>
 
         {/* Short description */}

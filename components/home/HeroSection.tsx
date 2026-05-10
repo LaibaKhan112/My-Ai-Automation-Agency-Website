@@ -161,12 +161,12 @@ export default function HeroSection() {
             {/* Stats */}
             <motion.div
               variants={fadeUp}
-              className="flex items-start gap-0 pt-1 border-t border-white/[0.08]"
+              className="flex items-start justify-center md:justify-start gap-0 pt-1 border-t border-white/[0.08]"
             >
               {STATS.map((stat, i) => (
                 <div
                   key={stat.label}
-                  className={`flex flex-col${
+                  className={`flex flex-col items-center md:items-start text-center md:text-left${
                     i !== STATS.length - 1
                       ? ' pr-4 mr-4 sm:pr-7 sm:mr-7 border-r border-white/[0.1]'
                       : ''
